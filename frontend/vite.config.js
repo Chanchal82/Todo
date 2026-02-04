@@ -6,8 +6,5 @@ export default defineConfig({
     react({
       jsxRuntime: "automatic"
     })
-  ],
-  optimizeDeps: {
-    disabled: true
-  }
+  ]
 });
